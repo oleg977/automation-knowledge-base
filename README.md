@@ -37,3 +37,26 @@ python -m pip install -r .\web_scraping\requirements.txt
 - Настоящие `.env`-файлы, токены, пароли и ключи не добавляются в Git.
 - Виртуальное окружение `.venv` создаётся локально и не публикуется.
 - Изменения готовятся в отдельной ветке, проверяются и только затем объединяются с `main`.
+
+## Навигация по разделам
+
+| Раздел | Содержимое |
+|---|---|
+| [`algorithms`](./algorithms) | Учебные примеры алгоритмов |
+| [`basics`](./basics) | Базовые конструкции Python |
+| [`concurrency`](./concurrency) | Потоки, процессы и асинхронное выполнение |
+| [`data_structures`](./data_structures) | Структуры данных |
+| [`database`](./database) | Работа с базами данных |
+| [`django_basic`](./django_basic) | Базовые примеры Django |
+| [`exceptions`](./exceptions) | Обработка исключений |
+| [`files`](./files) | Работа с файлами |
+| [`flask_basic`](./flask_basic) | Базовые примеры Flask |
+| [`functions`](./functions) | Функции Python |
+| [`git_basic`](./git_basic) | Команды и учебные материалы по Git |
+| [`modules_and_packages`](./modules_and_packages) | Модули, импорты и пакеты |
+| [`new_shoplist`](./new_shoplist) | Учебный проект Django |
+| [`oop`](./oop) | Объектно-ориентированное программирование |
+| [`python_basic`](./python_basic) | Дополнительные примеры Python |
+| [`telegram_bot`](./telegram_bot) | Примеры Telegram-ботов |
+| [`testing`](./testing) | Тестирование Python-кода |
+| [`web_scraping`](./web_scraping) | HTTP-запросы и веб-скрейпинг |
