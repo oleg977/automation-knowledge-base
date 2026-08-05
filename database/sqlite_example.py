@@ -1,8 +1,3 @@
-
-#### Пример содержимого файлов:
-
-##### `sqlite_example.py`
-```python
 import sqlite3
 
 def create_table():

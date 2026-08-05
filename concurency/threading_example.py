@@ -1,8 +1,3 @@
-
-#### Пример содержимого файлов:
-
-##### `threading_example.py`
-```python
 import threading
 import time
 

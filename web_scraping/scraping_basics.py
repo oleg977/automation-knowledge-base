@@ -1,8 +1,3 @@
-
-#### Пример содержимого файлов:
-
-##### `scraping_basics.py`
-```python
 import requests
 from bs4 import BeautifulSoup
 
