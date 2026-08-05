@@ -1,23 +1,43 @@
-
-
-*.pyc
+# Python
 __pycache__/
-venv/
-.venv/
-.env
-# Ignore IDE files
-.idea/
-.vscode/
-# Файлы PyCharm
+*.py[cod]
+*$py.class
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Tests and code quality tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
 *.iml
 
-# Виртуальное окружение
-
-# Логи, кэш
+# Logs
 *.log
 
-
-# Другие временные файлы
+# Operating system files
 .DS_Store
-
+Thumbs.db
