@@ -26,6 +26,7 @@
 | 01–03 | To be documented | Будут восстановлены по пройденным материалам | Черновик  |
 |    04 | Git Basics       | Основы Git                                   | Проверено |
 | 05 | [Git Branches](lessons/05-git-branches.md) | Ветки Git | Освоено |
+| 06 | [GitHub CLI and Repository Maintenance](lessons/06-github-cli-repository-maintenance.md) | GitHub CLI и обслуживание репозитория | Освоено |
 ## Основные термины
 
 | English      | Произношение        | Русский перевод                  |
