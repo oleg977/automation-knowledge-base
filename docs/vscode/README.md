@@ -29,6 +29,7 @@
 | 06 | [GitHub CLI and Repository Maintenance](lessons/06-github-cli-repository-maintenance.md) | GitHub CLI и обслуживание репозитория | Освоено |
 | 07 | [Source Control in VS Code](lessons/07-vscode-source-control.md) | Управление изменениями Git в VS Code | Освоено |
 | 08 | [Diff and Timeline in VS Code](lessons/08-vscode-diff-timeline.md) | Сравнение изменений и история файла | Осваивается |
+| 09 | [Restore Changes in VS Code](lessons/09-vscode-restore-changes.md) | Безопасная отмена и восстановление изменений | Осваивается |
 ## Основные термины
 
 | English      | Произношение        | Русский перевод                  |
